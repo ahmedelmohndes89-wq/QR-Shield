@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 2 * 1024 * 1024
-DATABASE = "qr_shield.db"
+DATABASE = "/tmp/qr_shield.db"
 
 SHORTENERS = {
     "bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly",
